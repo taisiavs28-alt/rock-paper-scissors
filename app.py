@@ -11,7 +11,7 @@ WINNING_COMBINATIONS = {
 CHOICE_SYMBOLS = {
     'rock': '🪨',
     'paper': '📄',
-    'scissors': ' '
+    'scissors': '✂️'
 }
 
 # --- Инициализация сессии (аналог переменных экземпляра класса) ---
@@ -74,7 +74,7 @@ with col2:
         play_round('paper')
         st.rerun()
 with col3:
-    if st.button(" Scissors", use_container_width=True):
+    if st.button("✂️ Scissors", use_container_width=True):
         play_round('scissors')
         st.rerun()
 
